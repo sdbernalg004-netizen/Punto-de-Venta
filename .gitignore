@@ -8,6 +8,8 @@ node_modules/
 pos_database.db
 pos_database.db-journal
 pos_database.db-wal
+pos_database.db-shm
+*.db-shm
 
 # Archivos del sistema y logs
 npm-debug.log*
