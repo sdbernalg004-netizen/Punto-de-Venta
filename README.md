@@ -4,6 +4,19 @@ Sistema integral de Punto de Venta (**POS**) diseñado para la gestión comercia
 
 ---
 
+## 🏗️ Arquitectura del Sistema
+
+```mermaid
+flowchart LR
+    C["Terminales POS / Admin Web"] -->|"HTTP REST + WebSockets (ws)"| S["Express 5 Server (Node.js)"]
+    S --> MW["Seguridad: JWT + bcryptjs + Roles/Sucursal + PIN Gerencial"]
+    MW --> CTRL["Controladores MVC (Ventas, Inventario, Turnos, Créditos, Facturación)"]
+    CTRL --> DB["Persistencia Dual: SQLite Local / Turso LibSQL"]
+    S -.->|"Contenedor"| DK["Docker / Render"]
+```
+
+---
+
 ## 🚀 Características Principales
 
 - **Punto de Venta y Sincronización en Tiempo Real:** Arquitectura basada en **Express 5** y **WebSockets (`ws`)** para reflejar actualizaciones al instante entre clientes conectados.

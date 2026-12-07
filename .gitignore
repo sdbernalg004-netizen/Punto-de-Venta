@@ -4,12 +4,15 @@ node_modules/
 # Variables de entorno locales con claves secretas
 .env
 
-# Base de datos SQLite local de pruebas (para que en la nube inicie limpia o con su propio volumen)
+# Base de datos SQLite local de pruebas y respaldos (para que en la nube inicie limpia o con su propio volumen)
 pos_database.db
 pos_database.db-journal
 pos_database.db-wal
 pos_database.db-shm
 *.db-shm
+backups/*.db
+backups/*.sqlite
+backups/*.sql
 
 # Archivos del sistema y logs
 npm-debug.log*

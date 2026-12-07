@@ -1,0 +1,2 @@
+# Esta carpeta almacena respaldos locales generados en tiempo de ejecución.
+# Los archivos .db/.sqlite/.sql están ignorados en .gitignore por seguridad.
